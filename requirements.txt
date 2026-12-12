@@ -1,0 +1,6 @@
+torch==2.12.1
+transformers==4.57.6
+peft==0.18.1
+accelerate==1.16.0
+openpyxl==3.1.5
+matplotlib==3.11.0
