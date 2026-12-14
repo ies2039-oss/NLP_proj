@@ -1,0 +1,31 @@
+# NYC community board budget responses: response-only classification
+
+NYC community boards submit budget requests for services, staffing, funding, and capital projects. City agencies publish responses to those requests. Code the degree to which the responding agency substantively supports, funds, or implements the requested action. An introductory statement endorsing the agency's position does not independently endorse the request.
+
+Use only the supplied Response, including explanations embedded in it. Do not infer missing request details, consult links, or use outside knowledge. Identify the agency's disposition, the scope of the action it describes, and its funding and implementation status. Read qualifications in the explanation together with the disposition.
+
+## Ordinal levels
+
+1. Rejected. The agency expressly declines, rules out, or denies the requested action and offers no concrete alternative that addresses the need. Acknowledging the need, providing a referral, inviting resubmission, or reporting existing services does not reverse an explicit rejection.
+2. Neutral or undetermined. The response seeks clarification or provides background, review, or assessment without a substantive decision. Give precedence to an explicit clarification-needed disposition over a generic statement about resource availability when the agency has not established what it is being asked to decide.
+3. Supported in principle, but not accommodated. The agency supports the aim but cannot provide the action or resources. This includes efforts to seek funding alone, prospective coordination or discussion, tentative efforts within available resources, and existing or related services without concrete progress toward the stated action.
+4. Partial, qualified, or underway. The agency documents meaningful progress on the action, commits to a concrete role in an identified alternative that addresses the need, or confirms partial coverage or funding. This also includes defined work in design or implementation, and an affirmative accommodation decision with an unresolved condition essential to delivery.
+5. Fully supported, funded, or completed. The agency makes a clear, unqualified commitment to accommodate the action, confirms full funding without identifying an incomplete implementation stage, or expressly determines that the action has been completed.
+
+## Decision boundaries
+
+- A statement that a topic is a priority or current focus is Level 2 if it supplies neither an express decision nor meaningful evidence of action. Confirmed operating service with documented relevant budget allocation or expansion is Level 4 when full satisfaction is unconfirmed. General funding for an area of work does not establish full funding of the requested action.
+- For Level 3 versus Level 4, distinguish an actual expansion underway in the same service from existing coverage for selected populations or facilities. Ongoing expansion can be partial progress even when funding for the next period is unavailable. Uneven coverage or a waiting list within the existing service does not establish progress on a broader action the agency says it cannot accommodate.
+- Active joint planning on the requested action with a defined scope is Level 4 even before funding is secured. If the agency explicitly says it cannot accommodate the request, a defined work scope alone is insufficient. Use Level 3 when the related work is contingent on an unmet prerequisite and substantive progress on the requested action is not established. Apply this rule before crediting design or planning. Preliminary work confined to finding funding or developing a possible future response is Level 3 when the agency supports the aim.
+- An explicit statement that the agency does not support the requested action is Level 1 if no concrete alternative is described. A sentence calling the need reasonable and citing unavailable funding is not an alternative, even when the disposition suggests that one may be possible.
+
+- Apply limitations to the action they actually concern. An explicit determination that this request has already been completed is Level 5 unless the response explicitly identifies an unfinished deliverable of that same request. Treat an ongoing program or broader rollout as supporting context unless the response expressly says the completed request depends on its remaining work. A firm delivery commitment can follow an established schedule and ordinary eligibility or prioritization criteria. Treat these as substantive limitations only where the reply identifies reduced scope, uncertain delivery, or an unmet resource need.
+- Funding and implementation are separate. Confirmed funding with project-specific design or implementation still underway is Level 4. Work to obtain funding, without substantive progress on the action, is Level 3 if the agency endorses or pursues it. An outright funding denial without endorsement is Level 1.
+- When the agency says it cannot accommodate the request, use Level 3 if it supports the aim. Use Level 4 only when the explanation shows concrete current or committed progress directly on the action or an identified alternative that meets part of the same need. A description of baseline service, existing coverage for a different scope, work contingent on an unresolved dependency, or preliminary coordination to develop a future action does not establish such progress.
+- Distinguish a concrete alternative from a referral or statement of intent. A defined role in an identified, active effort can qualify even when another organization leads it. A referral to an ordinary intake, inspection, or assessment process is procedural. It is not a substantive alternative unless the response commits to a remedy or an active project addressing the requested need. Merely suggesting another provider or offering to discuss future possibilities also does not qualify.
+- If an affirmative accommodation decision is qualified by uncertain future funding alone, use Level 4. Use Level 3 when the explanation affirmatively says the required resources cannot be determined or that accommodation will merely be attempted as resources permit.
+
+Return one JSON object with exactly two fields: "level" (an integer from 1 to 5) and "reason" (one concise English sentence grounded in the response).
+
+Response:
+{{Response}}
