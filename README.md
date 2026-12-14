@@ -6,7 +6,7 @@ This project compares four ways to classify NYC community board budget requests 
 
 | Task | Codebooks | Prompt text used by Qwen3-8B |
 | --- | --- | --- |
-| Request action | [v2, cited in the prompt](request_codebook_v2.pdf) and [v3, pilot calibration](request_codebook.pdf) | [Full v1 Classification Prompt](approach_3/request_action_prompt_v1.txt) |
+| Request action | [Cross-Agency Action Codebook v3](request_codebook.pdf) | [Full v1 Classification Prompt](approach_3/request_action_prompt_v1.txt) |
 | Agency response | [Response Responsiveness Codebook v1.0](response_codebook.pdf) | [Appendix A. Full Response-Only Prompt (v4.3)](approach_3/response_only_prompt_v4.3.txt) |
 
 The request prompt takes the combined request and explanation at `{{input}}`. The response prompt takes only the agency reply at `{{Response}}`.
