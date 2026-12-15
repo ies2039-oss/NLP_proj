@@ -22,6 +22,26 @@ Each approach folder contains the code and two Excel workbooks. Open a workbook 
 | [3. Qwen3-8B prompting](approach_3/) | [Requests](approach_3/request_app3_test_result.xlsx) | [Responses](approach_3/response_app3_test_result.xlsx) | The request prompt uses v1 and the response prompt uses v4.3. |
 | [4. Qwen3-8B LoRA fine-tuning](approach_4/) | [Requests](approach_4/request_app4_test_result.xlsx) | [Responses](approach_4/response_app4_test_result.xlsx) | Development macro F1 determined checkpoint selection. The response run selected epoch 27. |
 
+## Performance by text length and standardization
+
+[Open the analysis notebook](performance_by_text_length_and_standardization.ipynb) to compare accuracy and macro-F1 across all four approaches, including three versions of logistic regression. The notebook uses the eight saved prediction workbooks, so you can run it without a GPU or model weights.
+
+- **Text length:** We group examples by word count. For requests, we count the request and explanation together. For responses, we count only the agency reply.
+- **Text standardization:** We measure how often the wording appeared in training. For each test example, we calculate the percentage of consecutive four-word phrases that appeared in the training set for the same task. A score of 100% means every phrase appeared somewhere in training, possibly in different records.
+
+Fine-tuned Qwen3-8B had the highest accuracy and macro-F1 for requests in every length group. For agency replies, it scored highest on short replies, while bigram logistic regression scored highest on medium and long replies.
+
+### Run the analysis
+
+From the repository root, run the following commands and select **Run All** in Jupyter.
+
+```bash
+python -m pip install notebook pandas openpyxl numpy scikit-learn matplotlib ipython
+python -m notebook performance_by_text_length_and_standardization.ipynb
+```
+
+To save the results as CSV files, set `EXPORT = True` in the last cell. The notebook writes files to the repository root and stops if a target file already exists.
+
 ## Data and evaluation
 
 | Dataset | Input columns | Reference label | Training rows | Test rows |
